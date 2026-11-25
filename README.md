@@ -6,7 +6,7 @@ Mijn idee is is een physics based peggle game waar je tegen vijandige ruimte sch
 
 ## Conceptschets
 
-Titel: Peggle HELL!
+Titel: Bounce Invaders
 
 Genre: Physics-based arcade shooter?
 
