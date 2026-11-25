@@ -2,20 +2,19 @@
 
 ## Het idee
 
-Ik hou van bullet hell games dus ik denk dat ik een bullet hell peggle game ga maken
+Mijn idee is is een physics based peggle game waar je tegen vijandige ruimte schepen vernietigt met verschillende ballen zoals een black hole ball of homing ball.
 
 ## Conceptschets
 
 Titel: Peggle HELL!
 
-Genre: Physics-based arcade bullet hell (shmup)
+Genre: Physics-based arcade shooter?
 
 ## Beschrijving
-De speler schiet een bal naar beneden die dan tegen de enemies.
-Je moet tegelijk de bullets van de enemies ontwijken.
-Enemies hebben verschillende vormen en dat veranderd hoe de bal stuiter
-Elke keer dat de bal stuitert gaat je power meter omhoog.
-Als de power meter vol is zal je volgende schot 5 ballen schieten.
+De speler zit aan de boven kant van het scerm. Je kan heen en weer bewegen en schieten met je muis.
+Je schiet verschillende ballen door de schiet knop langer ingedrukt te houden.
+De pegs zijn enemy ruimteschepen die langzaam omhoog vliegen.
+Je hebt een charge bar en je gebruikt de charges om de ballen te schieten.
 
 ## Gameplaykern
 - **Bal:** Een energie bal
