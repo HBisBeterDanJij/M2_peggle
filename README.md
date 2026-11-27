@@ -22,9 +22,9 @@ Je hebt een "charge bar" die opvult als je enemies vernietigt
 chaoties met veel explosies.
 
 ## Structuur van het level
-- **Bovenaan:** schietplek (de speler richt en vuurt)  
-- **Midden:** enemies die naar boven gaan en de obstacels zoals pegs
-- **Onderaan:** waar de enemies vandaan komen
+- **Bovenaan:** schietplek (de speler richt en vuurt).
+- **Midden:** enemies die naar boven gaan en de obstacels zoals pegs.
+- **Onderaan:** een launch pad die je bal weer terug omhoog schiet.
 
 ---
 
