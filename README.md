@@ -1,7 +1,8 @@
 
 ## Conceptschets
 
-Titel: Rebound invaders!
+Titel: Rebound shapple!
+(shapple is a play on shape and peggle)
 
 Genre: Physics-based arcade puzzelgame
 
