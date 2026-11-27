@@ -1,7 +1,7 @@
 
 ## Conceptschets
 
-Titel: bounce invaders!
+Titel: Rebound invaders!
 
 Genre: Physics-based arcade puzzelgame
 
