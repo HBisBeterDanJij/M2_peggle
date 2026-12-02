@@ -2,7 +2,6 @@
 ## Conceptschets
 
 Titel: Rebound shapple!
-(shapple is a play on shape and peggle)
 
 Genre: Physics-based arcade puzzelgame
 
@@ -15,12 +14,12 @@ Je hebt een "charge bar" die opvult als je enemies vernietigt
 
 ## Gameplaykern
 - **Bal:** verschillende ballen zoals een gravity bal die enemies naar zich toe trekt.
-- **Targets / bumps:** ruimte schepen die langzaam dichterbij komen
+- **Targets / bumps:** vormen zoals circels en vierkanten die langzaam dichterbij komen
 - **Score:** punten + charge meter
-- **Doel:** over leef zolang mogelijk en krijg een hoge highscore
+- **Doel:** overleef zolang mogelijk en krijg een hoge highscore
 
 ## Stijl en sfeer
-chaoties met veel explosies.
+simpele vormen en een rustige stijl
 
 ## Structuur van het level
 - **Bovenaan:** schietplek (de speler richt en vuurt).

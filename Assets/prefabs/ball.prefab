@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 9002907872423426346}
   - component: {fileID: 1559960704420324665}
   - component: {fileID: 6107055740997960137}
+  - component: {fileID: 3040109709271462370}
   m_Layer: 0
   m_Name: ball
   m_TagString: Untagged
@@ -170,3 +171,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 86af3d641db29364db72dc5aa39b02d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ball_script
+--- !u!114 &3040109709271462370
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2274456714343746592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 274dc08ce289ae642857fe49190d2243, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RemoveBall

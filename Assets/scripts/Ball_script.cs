@@ -2,15 +2,17 @@ using UnityEngine;
 
 public class Ball_script : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public int damage = 10;
 
-    // Update is called once per frame
-    void Update()
+    // Fires automatically when two Rigidbody2D objects collide!
+    void OnCollisionEnter2D(Collision2D collision)
     {
-    
+        // Check if the object we hit has an Enemy script
+        EnemyScript enemy = collision.gameObject.GetComponent<EnemyScript>();
+
+        if (enemy != null)
+        {
+            enemy.TakeDamage(damage);
+        }
     }
 }
