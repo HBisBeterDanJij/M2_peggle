@@ -13,6 +13,7 @@ public class Ball_script : MonoBehaviour
         if (enemy != null)
         {
             enemy.TakeDamage(damage);
+            ScoreManager.Instance.AddScore(2);
         }
     }
 }

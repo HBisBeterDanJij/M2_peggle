@@ -44,10 +44,15 @@ Waar liep je tegenaan?
 Welke theorie of Unity-onderdelen heb je geleerd of toegepast?
 
 ### Week 2
-Wat heb je toegevoegd of verbeterd?  
+Wat heb je toegevoegd of verbeterd?
+In unity heb ik enemies en het hele spel verbeterd
 Hoe heb je dit technisch opgelost?  
-Wat ging goed en wat wil je volgende week anders doen?  
+met ai overleggen hoe ik dit maak en het dan zelf doen.
+Wat ging goed en wat wil je volgende week anders doen?
+volgende week gewoon meer toevoegen 
 Welke nieuwe Unity-concepten of physics-principes kwamen aan bod?
+materials om het bouncy te maken
 
 ### Week 3
-... vul elke week verder aan.
+Ik heb de godot versie van het spel helemaal opnieuw gemaakt met een nieuw combineer systeem waar je ballen samen kan voegen zodat het een sterkere bal word.
+unity versie heeft nu een score system
