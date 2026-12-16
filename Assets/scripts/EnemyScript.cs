@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 
@@ -14,6 +15,12 @@ public class EnemyScript : MonoBehaviour
     private Rigidbody2D rb;
     private Vector3 originalScale;
     private Coroutine punchCoroutine;
+
+    [SerializeField] private int scoreValue = 100;
+    public static event Action<string, int> onEnemyHit;
+
+
+
 
     void Start()
     {
@@ -51,6 +58,14 @@ public class EnemyScript : MonoBehaviour
                 StopCoroutine(punchCoroutine);
             }
             punchCoroutine = StartCoroutine(PunchScaleRoutine());
+        }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Ball"))
+        {
+            onEnemyHit?.Invoke(gameObject.tag, scoreValue);
         }
     }
 
